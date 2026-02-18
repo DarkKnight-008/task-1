@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rushit | Portfolio</title>
+
+  <!-- Tailwind Css CDN  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-950 text-gray-200 font-sans">
+
+  <!-- NAVBAR -->
+  <nav class="bg-gray-900 fixed w-full shadow-lg z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-500">Portfolio</h1>
+
+      <ul class="hidden md:flex gap-8 font-medium">
+        <li><a href="#about" class="hover:text-blue-500 transition">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-500 transition">Projects</a></li>
+        <li><a href="#skills" class="hover:text-blue-500 transition">Skills</a></li>
+        <li><a href="#contact" class="hover:text-blue-500 transition">Contact</a></li>
+      </ul>
+
+      <button id="menu-btn" class="md:hidden text-3xl">☰</button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-900 px-6 pb-4">
+      <a href="#about" class="block py-2 hover:text-blue-500">About</a>
+      <a href="#projects" class="block py-2 hover:text-blue-500">Projects</a>
+      <a href="#skills" class="block py-2 hover:text-blue-500">Skills</a>
+      <a href="#contact" class="block py-2 hover:text-blue-500">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+    <h2 class="text-5xl md:text-6xl font-bold mb-6" data-aos="fade-up">
+      Hi, I'm <span class="text-blue-500">Rushit</span>
+    </h2>
+
+    <p class="text-lg md:text-xl text-gray-400 max-w-2xl" data-aos="fade-up" data-aos-delay="200">
+      A passionate Web Developer building modern and responsive websites using HTML5, Tailwind CSS & JavaScript.
+    </p>
+
+    <div class="mt-8 flex gap-6" data-aos="fade-up" data-aos-delay="400">
+      <a href="#projects" class="bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+        View Projects
+      </a>
+
+      <a href="rtresume.pdf" download class="border border-blue-500 px-6 py-3 rounded-lg hover:bg-blue-500 hover:text-white transition">
+        Download Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT Section -->
+  <section id="about" class="py-20 bg-gray-900 px-6">
+    <div class="max-w-4xl mx-auto text-center" data-aos="fade-right">
+      <h3 class="text-4xl font-bold mb-6 text-blue-500">About Me</h3>
+      <p class="text-gray-400 text-lg leading-relaxed">
+        I am a dedicated web developer who enjoys turning ideas into real-world applications.
+        I focus on writing clean code and building responsive, user-friendly interfaces.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS Section -->
+  <section id="projects" class="py-20 px-6">
+    <h3 class="text-4xl font-bold text-center mb-12 text-blue-500" data-aos="fade-up">
+      Projects
+    </h3>
+
+    <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:scale-105 transition"
+           data-aos="zoom-in">
+        <h4 class="text-xl font-semibold mb-3">Portfolio Website</h4>
+        <p class="text-gray-400">A responsive portfolio built using HTML5 & Tailwind CSS.</p>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:scale-105 transition"
+           data-aos="zoom-in" data-aos-delay="200">
+        <h4 class="text-xl font-semibold mb-3">E-Commerce UI</h4>
+        <p class="text-gray-400">Modern shopping interface with responsive layout.</p>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:scale-105 transition"
+           data-aos="zoom-in" data-aos-delay="400">
+        <h4 class="text-xl font-semibold mb-3">Landing Page</h4>
+        <p class="text-gray-400">High-converting product landing page design.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS Section -->
+  <section id="skills" class="py-20 bg-gray-900 px-6">
+    <h3 class="text-4xl font-bold text-center mb-12 text-blue-500" data-aos="fade-up">
+      Skills
+    </h3>
+
+    <div class="max-w-4xl mx-auto" data-aos="fade-left">
+      <p>HTML5</p>
+      <div class="w-full bg-gray-700 rounded-full h-3 mb-4">
+        <div class="bg-blue-500 h-3 rounded-full w-11/12"></div>
+      </div>
+
+      <p>Tailwind CSS</p>
+      <div class="w-full bg-gray-700 rounded-full h-3 mb-4">
+        <div class="bg-blue-500 h-3 rounded-full w-10/12"></div>
+      </div>
+
+      <p>JavaScript</p>
+      <div class="w-full bg-gray-700 rounded-full h-3">
+        <div class="bg-blue-500 h-3 rounded-full w-8/12"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT Section-->
+  <section id="contact" class="py-20 px-6 text-center" data-aos="fade-up">
+    <h3 class="text-4xl font-bold mb-6 text-blue-500">Contact Me</h3>
+    <p class="text-gray-400 mb-2">Email: rushitmeena@email.com</p>
+    <p class="text-gray-400">Phone: 9327428209</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-center py-6">
+    <p class="text-gray-500">© 2026 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
